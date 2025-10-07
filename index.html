@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <link rel="stylesheet" href="style.css">
+  <title>Реєстрація</title>
+</head>
+<body>
+
+<form id="form">
+  <h2>Реєстрація</h2>
+
+  <label>Ім'я<input id="name" required></label>
+  <label>Email<input id="email" type="email" required></label>
+  <label>Дата народження<input id="birth" type="date" required></label>
+  <label>Посада / Роль<input id="role" required></label>
+
+  <label>Чи відвідували ви раніше наші заходи?</label>
+  <div class="radio-group">
+    <label><input type="radio" name="visited" value="так"> Так</label>
+    <label><input type="radio" name="visited" value="ні"> Ні</label>
+  </div>
+
+  <div id="eventWrap" class="hidden">
+    <label>Назвіть захід<input id="event"></label>
+  </div>
+
+  <div id="error" class="error"></div>
+  <button>Надіслати</button>
+</form>
+
+<script src="main.js" ></script>
+
+</body>
+</html>
